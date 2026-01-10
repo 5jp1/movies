@@ -14,22 +14,25 @@
         /* Prefer letting Chrome skip offscreen rendering */
         body.perf-mode img { content-visibility: auto; }
         :root {
-            --primary: #2a1847;    /* header/cards */
-            --secondary: #8b5cf6;  /* subtle accents */
-            --tertiary: #c084fc;   /* highlights/pills */
-            --dark: #120a1f;       /* page background */
-            --light: #f8f9fa;      /* text */
-            --gray: #6c757d;       /* muted text */
-            --danger: #dc3545;
-            --success: #28a745;
-            /* Accent (kept var name for minimal changes) */
-            --vlc-orange: #a855f7; /* accent purple */
-            --vlc-dark: #2d2d2d;
-            /* Restored previously implicit theme variables used throughout layout */
-            --header-bg: var(--primary);
-            --card-bg: #1d1233;
-            --input-bg: rgba(255,255,255,0.06);
-        }
+  --primary: #0a3d62;        /* header/cards */
+  --secondary: #1e90ff;      /* subtle accents */
+  --tertiary: #74b9ff;       /* highlights/pills */
+  --dark: #020b14;           /* page background */
+  --light: #f8f9fa;          /* text */
+  --gray: #6c757d;           /* muted text */
+  --danger: #dc3545;
+  --success: #28a745;
+
+  /* Accent (kept var name for minimal changes) */
+  --vlc-orange: #1e90ff;     /* now blue */
+  --vlc-dark: #2d2d2d;
+
+  /* Restored theme variables */
+  --header-bg: var(--primary);
+  --card-bg: #06223a;
+  --input-bg: rgba(255,255,255,0.06);
+}
+
         
         * {
             margin: 0;
@@ -35306,4 +35309,5 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 })();
 </script>
+
 </html>
